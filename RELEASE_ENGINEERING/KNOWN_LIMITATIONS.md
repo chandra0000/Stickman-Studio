@@ -1,7 +1,7 @@
 # Known Limitations — Windows Packaging & Release
 
 1. **Unsigned Binaries / Windows SmartScreen:**
-   - Because no paid EV Authenticode code-signing certificate is configured on the build host, `StickmanStudio.exe` and `StickmanStudio-Setup-v2.7.0-x64.exe` are unsigned. Windows SmartScreen may display an "Unknown publisher" prompt until reputation builds or an Authenticode certificate is supplied via `SIGNING_CERT_PFX`. Users can verify integrity via `SHA256SUMS.txt`.
+   - Because no paid EV Authenticode code-signing certificate is configured on the build host, `StickmanStudio.exe` and `StickmanStudio-Setup-v3.0.1-x64.exe` are unsigned. Windows SmartScreen may display an "Unknown publisher" prompt until reputation builds or an Authenticode certificate is supplied via `SIGNING_CERT_PFX`. Users can verify integrity via `SHA256SUMS.txt`.
 2. **Optional Heavy AI Extensions (Ollama & LCM DreamShaper):**
    - Optional external `Ollama` (`qwen3.5:0.8b`/`2b`) and optional `LCM_Dreamshaper_v7` (`torch` + `diffusers`, multi-GB) are intentionally excluded from the core installer to keep the base Windows installer compact and CPU-compatible. Stickman Studio's built-in `InbuiltAIDirector`, `SemanticSceneBrain`, and `AIBackgroundEngine` run 100% locally offline without them.
 3. **FFmpeg 9.1 License Separation:**
